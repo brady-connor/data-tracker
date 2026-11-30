@@ -139,3 +139,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-11-29,sydney,Sydney,weather-world,Australia,Oceania,17.5,16.7,71,10.0,1001.1
 2026-11-29,tokyo,Tokyo,weather-world,Japan,Asia,5.6,2.6,52,2.9,1021.6
 2026-11-29,toronto,Toronto,weather-world,Canada,North America,7.6,4.8,85,11.1,999.4
+2026-11-30,atlanta,Atlanta,weather-us,United States,North America,11.0,7.6,77,18.1,978.4
+2026-11-30,boston,Boston,weather-us,United States,North America,13.3,10.4,79,19.1,998.5
+2026-11-30,cairo,Cairo,weather-world,Egypt,Africa,16.7,15.2,56,6.4,1009.4
+2026-11-30,chicago,Chicago,weather-us,United States,North America,3.2,-0.9,71,12.2,989.3
+2026-11-30,denver,Denver,weather-us,United States,North America,13.9,10.1,25,6.6,833.4
+2026-11-30,houston,Houston,weather-us,United States,North America,15.2,13.9,51,5.9,1018.5
+2026-11-30,london,London,weather-world,United Kingdom,Europe,11.8,8.6,85,20.9,1018.3
+2026-11-30,los-angeles,Los Angeles,weather-us,United States,North America,18.4,19.7,92,8.0,1003.3
+2026-11-30,mexico-city,Mexico City,weather-world,Mexico,North America,16.7,18.0,65,2.6,788.1
+2026-11-30,miami,Miami,weather-us,United States,North America,26.5,31.2,91,13.7,1015.4
+2026-11-30,mumbai,Mumbai,weather-world,India,Asia,25.9,31.0,86,3.8,1015.1
+2026-11-30,new-york,New York,weather-us,United States,North America,12.4,7.9,73,26.5,1002.0
+2026-11-30,paris,Paris,weather-world,France,Europe,5.2,2.3,96,11.4,1025.0
+2026-11-30,phoenix,Phoenix,weather-us,United States,North America,21.1,19.5,30,2.5,974.3
+2026-11-30,sao-paulo,Sao Paulo,weather-world,Brazil,South America,22.4,24.6,83,9.1,931.7
+2026-11-30,seattle,Seattle,weather-us,United States,North America,10.0,6.8,81,16.8,984.9
+2026-11-30,singapore,Singapore,weather-world,Singapore,Asia,24.4,30.4,100,1.5,1007.0
+2026-11-30,sydney,Sydney,weather-world,Australia,Oceania,17.3,17.6,74,2.9,1012.6
+2026-11-30,tokyo,Tokyo,weather-world,Japan,Asia,6.1,4.2,77,1.8,1016.8
+2026-11-30,toronto,Toronto,weather-world,Canada,North America,5.7,0.6,65,20.0,1000.7
