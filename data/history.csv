@@ -219,3 +219,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-12-04,sydney,Sydney,weather-world,Australia,Oceania,20.7,21.6,86,14.4,1005.6
 2026-12-04,tokyo,Tokyo,weather-world,Japan,Asia,8.2,6.7,85,3.4,1013.5
 2026-12-04,toronto,Toronto,weather-world,Canada,North America,7.9,4.4,88,16.7,1011.9
+2026-12-05,atlanta,Atlanta,weather-us,United States,North America,20.3,22.3,91,9.0,981.6
+2026-12-05,boston,Boston,weather-us,United States,North America,9.7,7.5,94,12.6,1010.2
+2026-12-05,cairo,Cairo,weather-world,Egypt,Africa,18.2,16.4,49,7.2,1015.3
+2026-12-05,chicago,Chicago,weather-us,United States,North America,9.5,7.9,97,9.7,986.9
+2026-12-05,denver,Denver,weather-us,United States,North America,1.5,-0.9,98,3.1,833.3
+2026-12-05,houston,Houston,weather-us,United States,North America,25.0,28.6,92,15.4,1013.5
+2026-12-05,london,London,weather-world,United Kingdom,Europe,10.3,8.8,80,5.4,1034.3
+2026-12-05,los-angeles,Los Angeles,weather-us,United States,North America,9.1,5.5,47,8.7,1007.8
+2026-12-05,mexico-city,Mexico City,weather-world,Mexico,North America,11.4,10.5,79,2.1,787.5
+2026-12-05,miami,Miami,weather-us,United States,North America,27.2,31.6,84,12.6,1019.3
+2026-12-05,mumbai,Mumbai,weather-world,India,Asia,26.8,29.9,73,9.8,1012.9
+2026-12-05,new-york,New York,weather-us,United States,North America,15.1,14.4,90,12.3,1009.7
+2026-12-05,paris,Paris,weather-world,France,Europe,5.8,3.1,77,6.1,1030.8
+2026-12-05,phoenix,Phoenix,weather-us,United States,North America,8.9,7.0,82,6.0,977.6
+2026-12-05,sao-paulo,Sao Paulo,weather-world,Brazil,South America,22.7,23.4,63,7.0,933.4
+2026-12-05,seattle,Seattle,weather-us,United States,North America,4.6,2.6,87,2.3,1019.2
+2026-12-05,singapore,Singapore,weather-world,Singapore,Asia,25.3,31.6,100,3.5,1005.9
+2026-12-05,sydney,Sydney,weather-world,Australia,Oceania,21.3,25.1,95,2.2,1008.8
+2026-12-05,tokyo,Tokyo,weather-world,Japan,Asia,8.8,7.3,76,2.3,1012.4
+2026-12-05,toronto,Toronto,weather-world,Canada,North America,9.7,6.0,83,20.1,1003.0
