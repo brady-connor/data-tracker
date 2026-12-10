@@ -299,3 +299,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-12-09,sydney,Sydney,weather-world,Australia,Oceania,19.3,20.4,79,5.3,1001.0
 2026-12-09,tokyo,Tokyo,weather-world,Japan,Asia,7.7,6.1,90,4.7,1017.0
 2026-12-09,toronto,Toronto,weather-world,Canada,North America,5.5,1.5,67,12.2,1005.4
+2026-12-10,atlanta,Atlanta,weather-us,United States,North America,11.7,7.1,43,16.0,972.8
+2026-12-10,boston,Boston,weather-us,United States,North America,3.3,-0.4,67,8.4,1009.8
+2026-12-10,cairo,Cairo,weather-world,Egypt,Africa,11.8,10.4,67,2.4,1020.4
+2026-12-10,chicago,Chicago,weather-us,United States,North America,2.9,-1.5,83,16.1,980.9
+2026-12-10,denver,Denver,weather-us,United States,North America,12.9,7.6,28,17.6,841.5
+2026-12-10,houston,Houston,weather-us,United States,North America,15.2,12.2,48,10.8,1021.6
+2026-12-10,london,London,weather-world,United Kingdom,Europe,10.8,7.8,77,15.1,1011.2
+2026-12-10,los-angeles,Los Angeles,weather-us,United States,North America,27.7,23.8,9,5.6,1007.5
+2026-12-10,mexico-city,Mexico City,weather-world,Mexico,North America,21.7,19.9,36,5.1,788.6
+2026-12-10,miami,Miami,weather-us,United States,North America,24.8,27.0,74,10.5,1012.4
+2026-12-10,mumbai,Mumbai,weather-world,India,Asia,23.5,24.1,61,8.1,1012.4
+2026-12-10,new-york,New York,weather-us,United States,North America,6.4,3.6,80,7.9,1004.8
+2026-12-10,paris,Paris,weather-world,France,Europe,10.5,7.8,82,14.1,1008.6
+2026-12-10,phoenix,Phoenix,weather-us,United States,North America,23.8,20.1,19,9.3,980.0
+2026-12-10,sao-paulo,Sao Paulo,weather-world,Brazil,South America,22.7,25.1,86,10.9,927.6
+2026-12-10,seattle,Seattle,weather-us,United States,North America,8.3,2.7,79,30.5,1000.6
+2026-12-10,singapore,Singapore,weather-world,Singapore,Asia,24.1,29.5,100,5.0,1005.0
+2026-12-10,sydney,Sydney,weather-world,Australia,Oceania,24.4,26.8,58,2.9,1004.8
+2026-12-10,tokyo,Tokyo,weather-world,Japan,Asia,5.8,3.6,81,4.1,1013.5
+2026-12-10,toronto,Toronto,weather-world,Canada,North America,3.7,1.4,77,1.5,994.2
