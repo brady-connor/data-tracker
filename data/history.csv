@@ -459,3 +459,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-12-18,sydney,Sydney,weather-world,Australia,Oceania,20.2,20.4,80,14.3,1013.1
 2026-12-18,tokyo,Tokyo,weather-world,Japan,Asia,9.6,7.2,58,4.0,1018.0
 2026-12-18,toronto,Toronto,weather-world,Canada,North America,1.6,-2.3,91,12.5,1000.9
+2026-12-19,atlanta,Atlanta,weather-us,United States,North America,-0.2,-4.7,85,14.3,978.8
+2026-12-19,boston,Boston,weather-us,United States,North America,-0.6,-4.4,81,8.0,1014.8
+2026-12-19,cairo,Cairo,weather-world,Egypt,Africa,21.1,18.5,39,11.5,1023.2
+2026-12-19,chicago,Chicago,weather-us,United States,North America,-6.1,-10.4,88,8.7,988.2
+2026-12-19,denver,Denver,weather-us,United States,North America,9.3,5.1,33,8.6,835.9
+2026-12-19,houston,Houston,weather-us,United States,North America,7.2,5.3,93,6.3,1019.3
+2026-12-19,london,London,weather-world,United Kingdom,Europe,8.6,5.9,85,12.2,977.0
+2026-12-19,los-angeles,Los Angeles,weather-us,United States,North America,12.0,8.0,38,10.8,1003.8
+2026-12-19,mexico-city,Mexico City,weather-world,Mexico,North America,12.0,10.9,78,3.8,785.4
+2026-12-19,miami,Miami,weather-us,United States,North America,17.7,17.7,97,17.6,1013.1
+2026-12-19,mumbai,Mumbai,weather-world,India,Asia,29.0,29.5,44,9.3,1013.5
+2026-12-19,new-york,New York,weather-us,United States,North America,-0.3,-3.9,79,6.8,1014.7
+2026-12-19,paris,Paris,weather-world,France,Europe,12.0,8.6,72,18.6,982.6
+2026-12-19,phoenix,Phoenix,weather-us,United States,North America,6.8,3.7,69,7.8,975.8
+2026-12-19,sao-paulo,Sao Paulo,weather-world,Brazil,South America,24.4,26.8,80,13.1,930.5
+2026-12-19,seattle,Seattle,weather-us,United States,North America,6.1,4.7,92,1.5,1008.0
+2026-12-19,singapore,Singapore,weather-world,Singapore,Asia,25.5,31.5,97,4.7,1006.7
+2026-12-19,sydney,Sydney,weather-world,Australia,Oceania,19.4,21.3,83,2.3,1014.6
+2026-12-19,tokyo,Tokyo,weather-world,Japan,Asia,7.9,5.9,75,3.2,1017.1
+2026-12-19,toronto,Toronto,weather-world,Canada,North America,-4.2,-7.9,85,5.3,1007.1
