@@ -539,3 +539,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-12-22,sydney,Sydney,weather-world,Australia,Oceania,21.6,24.1,89,8.4,1001.2
 2026-12-22,tokyo,Tokyo,weather-world,Japan,Asia,4.7,2.2,77,3.4,1026.5
 2026-12-22,toronto,Toronto,weather-world,Canada,North America,0.9,-3.3,75,11.0,1009.3
+2026-12-23,atlanta,Atlanta,weather-us,United States,North America,14.0,12.5,95,17.1,971.1
+2026-12-23,boston,Boston,weather-us,United States,North America,4.1,0.3,73,11.2,1030.7
+2026-12-23,cairo,Cairo,weather-world,Egypt,Africa,25.2,22.2,18,5.1,1013.2
+2026-12-23,chicago,Chicago,weather-us,United States,North America,8.8,5.9,95,16.1,970.9
+2026-12-23,denver,Denver,weather-us,United States,North America,-9.7,-13.9,55,3.3,835.5
+2026-12-23,houston,Houston,weather-us,United States,North America,13.7,12.6,75,5.9,1003.5
+2026-12-23,london,London,weather-world,United Kingdom,Europe,11.6,9.1,79,13.3,1017.0
+2026-12-23,los-angeles,Los Angeles,weather-us,United States,North America,5.9,1.3,27,8.4,1011.8
+2026-12-23,mexico-city,Mexico City,weather-world,Mexico,North America,11.4,10.4,74,1.1,781.3
+2026-12-23,miami,Miami,weather-us,United States,North America,24.9,27.4,86,18.2,1015.3
+2026-12-23,mumbai,Mumbai,weather-world,India,Asia,25.8,28.7,75,10.8,1011.4
+2026-12-23,new-york,New York,weather-us,United States,North America,8.4,6.4,90,8.2,1022.0
+2026-12-23,paris,Paris,weather-world,France,Europe,9.8,7.1,79,12.4,1020.9
+2026-12-23,phoenix,Phoenix,weather-us,United States,North America,2.4,-1.7,39,5.6,981.4
+2026-12-23,sao-paulo,Sao Paulo,weather-world,Brazil,South America,31.9,35.4,41,9.7,932.5
+2026-12-23,seattle,Seattle,weather-us,United States,North America,2.0,-1.0,80,5.4,1016.0
+2026-12-23,singapore,Singapore,weather-world,Singapore,Asia,24.6,30.4,100,4.7,1006.9
+2026-12-23,sydney,Sydney,weather-world,Australia,Oceania,21.1,20.8,65,11.7,994.0
+2026-12-23,tokyo,Tokyo,weather-world,Japan,Asia,6.4,4.4,87,5.0,1020.1
+2026-12-23,toronto,Toronto,weather-world,Canada,North America,4.3,0.7,73,10.0,1002.9
