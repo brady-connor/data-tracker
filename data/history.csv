@@ -559,3 +559,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-12-23,sydney,Sydney,weather-world,Australia,Oceania,21.1,20.8,65,11.7,994.0
 2026-12-23,tokyo,Tokyo,weather-world,Japan,Asia,6.4,4.4,87,5.0,1020.1
 2026-12-23,toronto,Toronto,weather-world,Canada,North America,4.3,0.7,73,10.0,1002.9
+2026-12-24,atlanta,Atlanta,weather-us,United States,North America,5.9,0.8,80,23.5,972.1
+2026-12-24,boston,Boston,weather-us,United States,North America,14.3,11.8,86,22.0,1017.6
+2026-12-24,cairo,Cairo,weather-world,Egypt,Africa,26.7,24.9,27,5.2,1010.4
+2026-12-24,chicago,Chicago,weather-us,United States,North America,-5.9,-13.4,68,28.4,975.0
+2026-12-24,denver,Denver,weather-us,United States,North America,-8.3,-13.5,33,9.0,831.8
+2026-12-24,houston,Houston,weather-us,United States,North America,2.2,-1.4,77,8.4,1024.5
+2026-12-24,london,London,weather-world,United Kingdom,Europe,12.4,9.8,78,15.1,1019.1
+2026-12-24,los-angeles,Los Angeles,weather-us,United States,North America,5.5,0.6,31,10.6,1014.7
+2026-12-24,mexico-city,Mexico City,weather-world,Mexico,North America,14.4,13.4,66,3.1,784.6
+2026-12-24,miami,Miami,weather-us,United States,North America,25.9,29.8,94,18.9,1013.7
+2026-12-24,mumbai,Mumbai,weather-world,India,Asia,25.4,28.2,75,10.2,1012.3
+2026-12-24,new-york,New York,weather-us,United States,North America,15.9,11.2,93,42.6,1005.3
+2026-12-24,paris,Paris,weather-world,France,Europe,10.4,7.7,76,12.2,1023.9
+2026-12-24,phoenix,Phoenix,weather-us,United States,North America,0.5,-3.4,51,5.1,985.7
+2026-12-24,sao-paulo,Sao Paulo,weather-world,Brazil,South America,33.6,36.6,36,9.8,933.0
+2026-12-24,seattle,Seattle,weather-us,United States,North America,7.5,3.2,78,20.0,998.5
+2026-12-24,singapore,Singapore,weather-world,Singapore,Asia,26.2,31.5,87,5.3,1006.7
+2026-12-24,sydney,Sydney,weather-world,Australia,Oceania,15.3,11.9,82,28.4,1001.1
+2026-12-24,tokyo,Tokyo,weather-world,Japan,Asia,7.9,5.6,69,4.8,1018.2
+2026-12-24,toronto,Toronto,weather-world,Canada,North America,9.8,5.1,77,25.3,986.4
