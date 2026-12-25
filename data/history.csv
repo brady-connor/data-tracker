@@ -579,3 +579,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2026-12-24,sydney,Sydney,weather-world,Australia,Oceania,15.3,11.9,82,28.4,1001.1
 2026-12-24,tokyo,Tokyo,weather-world,Japan,Asia,7.9,5.6,69,4.8,1018.2
 2026-12-24,toronto,Toronto,weather-world,Canada,North America,9.8,5.1,77,25.3,986.4
+2026-12-25,atlanta,Atlanta,weather-us,United States,North America,-1.1,-6.1,70,14.5,986.4
+2026-12-25,boston,Boston,weather-us,United States,North America,9.8,6.8,92,18.1,999.5
+2026-12-25,cairo,Cairo,weather-world,Egypt,Africa,23.2,21.8,42,8.9,1012.7
+2026-12-25,chicago,Chicago,weather-us,United States,North America,-7.3,-13.5,66,18.9,982.7
+2026-12-25,denver,Denver,weather-us,United States,North America,1.3,-2.7,38,4.6,832.0
+2026-12-25,houston,Houston,weather-us,United States,North America,1.9,-1.1,75,4.1,1026.9
+2026-12-25,london,London,weather-world,United Kingdom,Europe,13.7,11.4,74,14.8,1023.9
+2026-12-25,los-angeles,Los Angeles,weather-us,United States,North America,6.8,2.4,40,9.8,1009.2
+2026-12-25,mexico-city,Mexico City,weather-world,Mexico,North America,8.1,6.3,83,4.2,787.0
+2026-12-25,miami,Miami,weather-us,United States,North America,13.3,9.7,76,23.4,1025.0
+2026-12-25,mumbai,Mumbai,weather-world,India,Asia,24.9,27.3,72,9.5,1012.7
+2026-12-25,new-york,New York,weather-us,United States,North America,3.2,-2.0,88,22.8,1005.3
+2026-12-25,paris,Paris,weather-world,France,Europe,12.1,10.7,83,8.5,1026.7
+2026-12-25,phoenix,Phoenix,weather-us,United States,North America,0.1,-3.8,62,6.1,979.2
+2026-12-25,sao-paulo,Sao Paulo,weather-world,Brazil,South America,34.1,38.5,34,1.5,932.5
+2026-12-25,seattle,Seattle,weather-us,United States,North America,5.2,3.2,87,2.9,1004.4
+2026-12-25,singapore,Singapore,weather-world,Singapore,Asia,25.5,32.0,97,1.8,1007.1
+2026-12-25,sydney,Sydney,weather-world,Australia,Oceania,14.7,13.1,90,17.4,998.1
+2026-12-25,tokyo,Tokyo,weather-world,Japan,Asia,3.1,1.0,99,2.9,994.2
+2026-12-25,toronto,Toronto,weather-world,Canada,North America,-1.3,-8.5,65,28.8,993.7
