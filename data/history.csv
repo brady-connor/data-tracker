@@ -739,3 +739,23 @@ date,item_id,item,source,country,region,temp_c,feels_like_c,humidity_pct,wind_km
 2027-01-01,sydney,Sydney,weather-world,Australia,Oceania,18.0,18.5,80,6.8,1011.6
 2027-01-01,tokyo,Tokyo,weather-world,Japan,Asia,1.4,-2.8,41,6.4,1004.4
 2027-01-01,toronto,Toronto,weather-world,Canada,North America,3.4,-0.5,79,12.5,1007.8
+2027-01-02,atlanta,Atlanta,weather-us,United States,North America,9.9,7.3,60,6.0,981.2
+2027-01-02,boston,Boston,weather-us,United States,North America,-1.4,-5.8,81,11.8,1019.6
+2027-01-02,cairo,Cairo,weather-world,Egypt,Africa,21.2,18.5,32,8.9,1015.1
+2027-01-02,chicago,Chicago,weather-us,United States,North America,2.0,-2.4,76,14.1,996.0
+2027-01-02,denver,Denver,weather-us,United States,North America,-0.3,-5.4,37,10.6,821.3
+2027-01-02,houston,Houston,weather-us,United States,North America,16.9,18.0,94,6.4,1016.4
+2027-01-02,london,London,weather-world,United Kingdom,Europe,4.1,0.3,71,10.8,999.2
+2027-01-02,los-angeles,Los Angeles,weather-us,United States,North America,9.5,8.9,90,0.5,995.6
+2027-01-02,mexico-city,Mexico City,weather-world,Mexico,North America,8.6,6.8,68,0.7,784.4
+2027-01-02,miami,Miami,weather-us,United States,North America,14.5,13.5,79,8.9,1021.2
+2027-01-02,mumbai,Mumbai,weather-world,India,Asia,28.2,29.8,56,11.4,1015.1
+2027-01-02,new-york,New York,weather-us,United States,North America,1.5,-2.3,78,9.7,1015.5
+2027-01-02,paris,Paris,weather-world,France,Europe,7.2,3.7,70,11.9,996.9
+2027-01-02,phoenix,Phoenix,weather-us,United States,North America,11.5,9.9,88,9.8,968.4
+2027-01-02,sao-paulo,Sao Paulo,weather-world,Brazil,South America,28.5,33.5,55,3.3,933.4
+2027-01-02,seattle,Seattle,weather-us,United States,North America,2.2,-0.5,96,6.0,997.5
+2027-01-02,singapore,Singapore,weather-world,Singapore,Asia,25.5,31.0,92,4.9,1009.7
+2027-01-02,sydney,Sydney,weather-world,Australia,Oceania,19.2,19.8,81,9.4,1010.6
+2027-01-02,tokyo,Tokyo,weather-world,Japan,Asia,3.3,-0.3,52,5.4,1005.5
+2027-01-02,toronto,Toronto,weather-world,Canada,North America,-0.7,-4.8,86,11.0,1014.3
